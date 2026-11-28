@@ -30,14 +30,20 @@
     <main>
         <section id="overview">
             <h2>Overview</h2>
-        </section>
+            <p> gem5 lacks support for virtual machine extensions on Intel processors.  It is easy to conflate hardware-assisted sim via KVM with modeling hardware-assisted virtualization used by KVM.  When using KVM hardware-assisted sim in gem5, the virtualization comes from the host processor and is used to speed up the simulation.</p>
+            <p> Modeling hardware-assisted virtualization allows for the study of this very process and the performance implications of nested address translation.  This is particularly important because there is no universally optimal configuration of page sizes, paging structures, or translation cache hierarchies.  gem5-vmx provides an environment for evaluating the effectiveness of different translation configurations across workloads.</p>
+            <p> gem5-vmx is an extension of the gem5 simulator implementing Intel VMX, Extended Page Tables (EPT), and combined address translation caching. </p>
+          </section>
 
         <section id="documentation">
             <h2>Documentation</h2>
+            <h3> Getting Started</h3>
+            <p> The gem5-vmx source code is available on GitHub.  To build and run gem5-vmx, follow the instructions in the README file.  The README also contains a list of dependencies and instructions for installing them.</p>
         </section>
 
         <section id="architecture">
             <h2>Architecture</h2>
+            
         </section>
 
         <section id="experiments">
