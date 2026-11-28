@@ -1,69 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Seaver Olson — Systems Researcher</title>
+    <title>Seaver Olson</title>
 
-  <meta
-    name="description"
-    content="Seaver Olson — systems researcher interested in low-level systems, architecture, virtualization, simulation, and technical writing."
-  />
+    <meta name="description"
+          content="Seaver Olson. Computer architecture, virtualization,
+                   and systems research.">
 
-  <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <div class="site-shell">
-    <aside class="sidebar">
-      <a class="monogram" href="#top" aria-label="Seaver Olson home">
-        SO
-      </a>
+    <header>
+        <h1>Seaver Olson</h1>
 
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#research">Research</a>
-        <a href="#systems">Systems</a>
-        <a href="#projects">Projects</a>
-        <a href="#notes">Notes</a>
-        <a href="#archives">Archives</a>
-        <a href="#contact">Contact</a>
-      </nav>
+        <p class="affiliation">
+            Computer Science · Loyola University Chicago
+        </p>
 
-      <div class="sidebar-status" aria-label="Site status">
-        <p class="label">System status</p>
-        <p><span class="status-dot"></span> Nominal</p>
-      </div>
-    </aside>
-    <main id="top">
+        <nav>
+            <a href="https://github.com/seaver-olson">GitHub</a>
+            <a href="mailto:sjolson007@gmail.com">Email</a>
+        </nav>
+    </header>
 
-      <section id="research" class="section">
- 
-      </section>
+    <main>
+        <section id="about">
+            <p>
+                I am an undergraduate computer science researcher
+                interested in computer architecture, operating systems,
+                virtualization, and architectural simulation.
+            </p>
 
-      <section id="projects" class="section grid-section">
-       
-      </section>
+            <p>
+                My current research focuses on modeling hardware-assisted
+                virtualization and studying the memory-system costs of
+                nested address translation.
+            </p>
+        </section>
 
-      <section id="notes" class="section split-section">
-      
-      </section>
+        <section id="research">
+            <h2>Research</h2>
 
-      <section id="archives" class="section archive-section">
-       
-      </section>
+            <article>
+                <div class="project-heading">
+                    <h3>gem5-vmx</h3>
+                    <span class="date">2026–present</span>
+                </div>
 
-      <section id="contact" class="section contact-section">
-        <p class="eyebrow">Contact</p>
+                <p>
+                    An extension of the gem5 simulator implementing Intel
+                    VMX, Extended Page Tables (EPT), and combined address
+                    translation caching.
+                </p>
 
-        <h2>Find me</h2>
+                <p>
+                    The project investigates the architectural behavior
+                    and performance costs of hardware-assisted
+                    virtualization using execution-driven simulation.
+                </p>
 
-        <div class="contact-links">
-          <a href="https://github.com/seaver-olson">GitHub</a>
-          <a href="mailto:sjolson007@gmail.com">Email</a>
-        </div>
-      </section>
+                <p class="links">
+                    <a href="https://github.com/seaver-olson/gem5-vmx">
+                        Source code
+                    </a>
+                    <a href="./gem5-vmx.html">
+                        Documentation
+                    </a>
+                </p>
+            </article>
+        </section>
+
+        <section id="interests">
+            <h2>Research interests</h2>
+
+            <ul>
+                <li>Computer architecture</li>
+                <li>Hardware-assisted virtualization</li>
+                <li>Memory systems and address translation</li>
+                <li>Architectural simulation</li>
+            </ul>
+        </section>
     </main>
-  </div>
+
+    <footer>
+        Seaver Olson · Chicago, Illinois
+    </footer>
 </body>
 </html>
